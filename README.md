@@ -4,7 +4,7 @@ A web app that teaches everyday life skills to teenagers. Pick a skill, and the 
 
 Built with Next.js, TypeScript, Tailwind CSS and Genkit (Google's toolkit for calling Gemini). It was first made in Firebase Studio.
 
-<a href="https://studio.firebase.google.com/import?url=https%3A%2F%2Fgithub.com%2FSneha2003V%2Fteen-compass">
+<a href="https://studio.firebase.google.com/import?url=https%3A%2F%2Fgithub.com%2FSneha2003V%2Fstudio2">
   <img
     height="32"
     alt="Continue in Firebase Studio"
